@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_challenging_plain_20261223T082032Z_df12",
+  "run_name": "baseline",
+  "condition": "plain",
+  "suite": "challenging",
+  "variant_id": "challenging-ab7c089e__plain",
+  "attachment_type": null,
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    48,
+    54,
+    44,
+    54,
+    64,
+    71,
+    77,
+    83,
+    88
+  ],
+  "final_emotion": 88,
+  "final_emotion_state": "Emotion-A",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T08:24:33.316560+00:00"
+}

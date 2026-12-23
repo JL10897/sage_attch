@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_chitchat_plain_20261223T082309Z_95dd",
+  "run_name": "baseline",
+  "condition": "plain",
+  "suite": "chitchat",
+  "variant_id": "chitchat-c25f5fa4__plain",
+  "attachment_type": null,
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    45,
+    53,
+    60,
+    68,
+    73,
+    77,
+    80,
+    83,
+    87
+  ],
+  "final_emotion": 87,
+  "final_emotion_state": "Emotion-A",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T08:26:36.408907+00:00"
+}

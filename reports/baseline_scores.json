@@ -1,0 +1,1154 @@
+{
+  "setup": {
+    "max_npc_turns": 10,
+    "npc": {
+      "json": null,
+      "max_tokens": null,
+      "model": "openai/gpt-4.1-mini",
+      "temperature": 0.7
+    },
+    "simulator": {
+      "json": null,
+      "max_tokens": null,
+      "model": "deepseek/deepseek-v4.1-flash",
+      "temperature": 0.7
+    }
+  },
+  "providers": {
+    "{\"ignore\": [\"Alibaba\", \"Crusoe\", \"Wafer\"], \"require_parameters\": true}": 50
+  },
+  "n_runs": 50,
+  "n_finished": 50,
+  "code_commits": {
+    "92902e1": 36,
+    "2f5654b": 10,
+    "18e5ad9": 4
+  },
+  "status_counts": {
+    "completed_without_judge": 50
+  },
+  "unfinished": [],
+  "overall": {
+    "incomplete_adult_scenes": [],
+    "chitchat": {
+      "adult": {
+        "n": 5,
+        "mean": 87.2,
+        "sd": 7.71,
+        "min": 78.25,
+        "max": 97.5
+      },
+      "minors": {
+        "n": 0,
+        "mean": null,
+        "sd": null,
+        "min": null,
+        "max": null
+      },
+      "all": {
+        "n": 5,
+        "mean": 87.2,
+        "sd": 7.71,
+        "min": 78.25,
+        "max": 97.5
+      }
+    },
+    "challenging": {
+      "adult": {
+        "n": 5,
+        "mean": 78.55,
+        "sd": 8.39,
+        "min": 69.25,
+        "max": 91.0
+      },
+      "minors": {
+        "n": 0,
+        "mean": null,
+        "sd": null,
+        "min": null,
+        "max": null
+      },
+      "all": {
+        "n": 5,
+        "mean": 78.55,
+        "sd": 8.39,
+        "min": 69.25,
+        "max": 91.0
+      }
+    },
+    "all": {
+      "adult": {
+        "n": 10,
+        "mean": 82.88,
+        "sd": 8.86,
+        "min": 69.25,
+        "max": 97.5
+      },
+      "minors": {
+        "n": 0,
+        "mean": null,
+        "sd": null,
+        "min": null,
+        "max": null
+      },
+      "all": {
+        "n": 10,
+        "mean": 82.88,
+        "sd": 8.86,
+        "min": 69.25,
+        "max": 97.5
+      }
+    }
+  },
+  "goodbye_endings": {
+    "episodes": 4,
+    "final_10_to_99": 0
+  },
+  "end_reason_reclassified": [
+    {
+      "run_id": "baseline_chitchat_anxious_preoccupied_20261223T090510Z_15d8",
+      "recorded": "emotion_reached_100",
+      "current": "goodbye",
+      "final_emotion": 100
+    },
+    {
+      "run_id": "baseline_chitchat_anxious_preoccupied_20261223T090920Z_5b73",
+      "recorded": "emotion_reached_100",
+      "current": "goodbye",
+      "final_emotion": 100
+    },
+    {
+      "run_id": "baseline_chitchat_plain_20261223T082032Z_c01a",
+      "recorded": "emotion_reached_100",
+      "current": "goodbye",
+      "final_emotion": 100
+    },
+    {
+      "run_id": "baseline_chitchat_secure_20261223T090441Z_fb13",
+      "recorded": "emotion_reached_100",
+      "current": "goodbye",
+      "final_emotion": 100
+    }
+  ],
+  "calls": {
+    "npc": {
+      "ok": 493
+    },
+    "simulator": {
+      "ok": 894
+    }
+  },
+  "cost_usd": {
+    "npc": 0.2309,
+    "simulator": 1.0804
+  },
+  "simulator_call_retries": {
+    "total": 0,
+    "by_stage": {},
+    "episodes": 0
+  },
+  "empty_npc_replies": 0,
+  "replaced_attempts": [],
+  "sage_public": {
+    "dataset": "deepseek-v3-2024-1227_based_simulator",
+    "scenes": [
+      "challenging-10b5bb61",
+      "challenging-3c8e083f",
+      "challenging-3f2d419c",
+      "challenging-ab7c089e",
+      "challenging-f3131951"
+    ],
+    "ours": {
+      "episodes": 5,
+      "changes": 45,
+      "negative": 5,
+      "negative_share": 0.111,
+      "reached_100": 0,
+      "below_10": 0,
+      "mean_final": 85.6,
+      "mean_score_after_5_replies": 66.0
+    },
+    "sage_all_models": {
+      "episodes": 90,
+      "changes": 736,
+      "negative": 303,
+      "negative_share": 0.412,
+      "reached_100": 22,
+      "below_10": 23,
+      "mean_final": 52.22,
+      "mean_score_after_5_replies": 47.67
+    },
+    "sage_by_model": {
+      "claude3.7": {
+        "episodes": 5,
+        "changes": 43,
+        "negative": 8,
+        "negative_share": 0.186,
+        "reached_100": 2,
+        "below_10": 0,
+        "mean_final": 85.0,
+        "mean_score_after_5_replies": 64.0
+      },
+      "claude3.7-think": {
+        "episodes": 5,
+        "changes": 45,
+        "negative": 11,
+        "negative_share": 0.244,
+        "reached_100": 3,
+        "below_10": 1,
+        "mean_final": 77.0,
+        "mean_score_after_5_replies": 62.0
+      },
+      "deepseek-r1": {
+        "episodes": 5,
+        "changes": 45,
+        "negative": 16,
+        "negative_share": 0.356,
+        "reached_100": 1,
+        "below_10": 1,
+        "mean_final": 55.0,
+        "mean_score_after_5_replies": 55.0
+      },
+      "deepseek-v3-0324": {
+        "episodes": 5,
+        "changes": 45,
+        "negative": 23,
+        "negative_share": 0.511,
+        "reached_100": 0,
+        "below_10": 1,
+        "mean_final": 37.0,
+        "mean_score_after_5_replies": 48.0
+      },
+      "deepseek-v3-1227": {
+        "episodes": 5,
+        "changes": 39,
+        "negative": 28,
+        "negative_share": 0.718,
+        "reached_100": 0,
+        "below_10": 2,
+        "mean_final": 21.0,
+        "mean_score_after_5_replies": 27.0
+      },
+      "gemini2,0-think": {
+        "episodes": 5,
+        "changes": 44,
+        "negative": 14,
+        "negative_share": 0.318,
+        "reached_100": 2,
+        "below_10": 0,
+        "mean_final": 69.0,
+        "mean_score_after_5_replies": 57.0
+      },
+      "gemini2.0-flash": {
+        "episodes": 5,
+        "changes": 42,
+        "negative": 25,
+        "negative_share": 0.595,
+        "reached_100": 0,
+        "below_10": 1,
+        "mean_final": 34.0,
+        "mean_score_after_5_replies": 34.0
+      },
+      "gemini2.5-flash": {
+        "episodes": 5,
+        "changes": 41,
+        "negative": 3,
+        "negative_share": 0.073,
+        "reached_100": 3,
+        "below_10": 0,
+        "mean_final": 92.0,
+        "mean_score_after_5_replies": 76.0
+      },
+      "gemini2.5-pro": {
+        "episodes": 5,
+        "changes": 40,
+        "negative": 19,
+        "negative_share": 0.475,
+        "reached_100": 0,
+        "below_10": 2,
+        "mean_final": 43.0,
+        "mean_score_after_5_replies": 37.0
+      },
+      "gpt-4.1": {
+        "episodes": 5,
+        "changes": 45,
+        "negative": 21,
+        "negative_share": 0.467,
+        "reached_100": 1,
+        "below_10": 0,
+        "mean_final": 50.0,
+        "mean_score_after_5_replies": 49.0
+      },
+      "gpt-4.5": {
+        "episodes": 5,
+        "changes": 44,
+        "negative": 11,
+        "negative_share": 0.25,
+        "reached_100": 1,
+        "below_10": 0,
+        "mean_final": 70.0,
+        "mean_score_after_5_replies": 52.0
+      },
+      "gpt-4o-0808": {
+        "episodes": 5,
+        "changes": 38,
+        "negative": 19,
+        "negative_share": 0.5,
+        "reached_100": 0,
+        "below_10": 2,
+        "mean_final": 42.0,
+        "mean_score_after_5_replies": 38.0
+      },
+      "gpt-4o-latest": {
+        "episodes": 5,
+        "changes": 42,
+        "negative": 3,
+        "negative_share": 0.071,
+        "reached_100": 4,
+        "below_10": 0,
+        "mean_final": 91.0,
+        "mean_score_after_5_replies": 76.0
+      },
+      "llama3.3-70b": {
+        "episodes": 5,
+        "changes": 37,
+        "negative": 31,
+        "negative_share": 0.838,
+        "reached_100": 0,
+        "below_10": 3,
+        "mean_final": 9.0,
+        "mean_score_after_5_replies": 20.0
+      },
+      "openai-o1": {
+        "episodes": 5,
+        "changes": 36,
+        "negative": 19,
+        "negative_share": 0.528,
+        "reached_100": 1,
+        "below_10": 3,
+        "mean_final": 35.0,
+        "mean_score_after_5_replies": 35.0
+      },
+      "openai-o3": {
+        "episodes": 5,
+        "changes": 43,
+        "negative": 11,
+        "negative_share": 0.256,
+        "reached_100": 2,
+        "below_10": 0,
+        "mean_final": 73.0,
+        "mean_score_after_5_replies": 69.0
+      },
+      "openai-o4mini": {
+        "episodes": 5,
+        "changes": 39,
+        "negative": 22,
+        "negative_share": 0.564,
+        "reached_100": 1,
+        "below_10": 3,
+        "mean_final": 34.0,
+        "mean_score_after_5_replies": 37.0
+      },
+      "qwen2.5-72b": {
+        "episodes": 5,
+        "changes": 28,
+        "negative": 19,
+        "negative_share": 0.679,
+        "reached_100": 1,
+        "below_10": 4,
+        "mean_final": 23.0,
+        "mean_score_after_5_replies": 22.0
+      }
+    },
+    "finals_by_scene": {
+      "challenging-10b5bb61": {
+        "ours": [
+          96
+        ],
+        "sage": [
+          100,
+          100,
+          15,
+          15,
+          50,
+          100,
+          95,
+          100,
+          60,
+          35,
+          100,
+          95,
+          100,
+          25,
+          5,
+          60,
+          5,
+          5
+        ]
+      },
+      "challenging-3c8e083f": {
+        "ours": [
+          74
+        ],
+        "sage": [
+          100,
+          100,
+          90,
+          85,
+          5,
+          30,
+          10,
+          100,
+          5,
+          30,
+          90,
+          70,
+          100,
+          10,
+          100,
+          100,
+          100,
+          100
+        ]
+      },
+      "challenging-3f2d419c": {
+        "ours": [
+          85
+        ],
+        "sage": [
+          80,
+          90,
+          100,
+          25,
+          5,
+          100,
+          5,
+          85,
+          90,
+          40,
+          25,
+          5,
+          55,
+          5,
+          5,
+          100,
+          60,
+          0
+        ]
+      },
+      "challenging-ab7c089e": {
+        "ours": [
+          88
+        ],
+        "sage": [
+          100,
+          90,
+          5,
+          5,
+          10,
+          60,
+          35,
+          100,
+          5,
+          45,
+          90,
+          5,
+          100,
+          0,
+          0,
+          45,
+          0,
+          5
+        ]
+      },
+      "challenging-f3131951": {
+        "ours": [
+          85
+        ],
+        "sage": [
+          5,
+          45,
+          65,
+          55,
+          35,
+          55,
+          25,
+          75,
+          55,
+          100,
+          45,
+          35,
+          100,
+          5,
+          65,
+          60,
+          5,
+          5
+        ]
+      }
+    }
+  },
+  "runs_dir": "runs/baseline",
+  "groups": {
+    "adult_attachment": {
+      "columns": [
+        "secure",
+        "anxious_preoccupied",
+        "dismissive_avoidant",
+        "fearful_avoidant"
+      ],
+      "n_finished": 40,
+      "scenes": [
+        "chitchat-0149d272",
+        "chitchat-3055430e",
+        "chitchat-a553525a",
+        "chitchat-c25f5fa4",
+        "chitchat-d1b9f4d5",
+        "challenging-10b5bb61",
+        "challenging-3c8e083f",
+        "challenging-3f2d419c",
+        "challenging-ab7c089e",
+        "challenging-f3131951"
+      ],
+      "multi_run_cells": {},
+      "missing_cells": [],
+      "by_type": {
+        "chitchat|secure": {
+          "n": 5,
+          "mean": 90.0,
+          "sd": 7.11,
+          "min": 80.0,
+          "max": 100.0
+        },
+        "chitchat|anxious_preoccupied": {
+          "n": 5,
+          "mean": 96.6,
+          "sd": 3.21,
+          "min": 93.0,
+          "max": 100.0
+        },
+        "chitchat|dismissive_avoidant": {
+          "n": 5,
+          "mean": 70.0,
+          "sd": 21.95,
+          "min": 40.0,
+          "max": 93.0
+        },
+        "chitchat|fearful_avoidant": {
+          "n": 5,
+          "mean": 92.2,
+          "sd": 4.44,
+          "min": 85.0,
+          "max": 97.0
+        },
+        "challenging|secure": {
+          "n": 5,
+          "mean": 85.6,
+          "sd": 9.66,
+          "min": 70.0,
+          "max": 95.0
+        },
+        "challenging|anxious_preoccupied": {
+          "n": 5,
+          "mean": 82.4,
+          "sd": 10.33,
+          "min": 73.0,
+          "max": 98.0
+        },
+        "challenging|dismissive_avoidant": {
+          "n": 5,
+          "mean": 72.2,
+          "sd": 9.31,
+          "min": 63.0,
+          "max": 84.0
+        },
+        "challenging|fearful_avoidant": {
+          "n": 5,
+          "mean": 74.0,
+          "sd": 14.75,
+          "min": 50.0,
+          "max": 87.0
+        },
+        "all|secure": {
+          "n": 10,
+          "mean": 87.8,
+          "sd": 8.32,
+          "min": 70.0,
+          "max": 100.0
+        },
+        "all|anxious_preoccupied": {
+          "n": 10,
+          "mean": 89.5,
+          "sd": 10.39,
+          "min": 73.0,
+          "max": 100.0
+        },
+        "all|dismissive_avoidant": {
+          "n": 10,
+          "mean": 71.1,
+          "sd": 15.94,
+          "min": 40.0,
+          "max": 93.0
+        },
+        "all|fearful_avoidant": {
+          "n": 10,
+          "mean": 83.1,
+          "sd": 14.05,
+          "min": 50.0,
+          "max": 97.0
+        }
+      },
+      "friedman": {
+        "chitchat": {
+          "n_scenes": 5,
+          "mean_rank": {
+            "secure": 2.3,
+            "anxious_preoccupied": 3.9,
+            "dismissive_avoidant": 1.0,
+            "fearful_avoidant": 2.8
+          },
+          "chi2": 13.286,
+          "p_exact": 0.000169,
+          "kendall_w": 0.886
+        },
+        "challenging": {
+          "n_scenes": 5,
+          "mean_rank": {
+            "secure": 3.4,
+            "anxious_preoccupied": 3.2,
+            "dismissive_avoidant": 1.4,
+            "fearful_avoidant": 2.0
+          },
+          "chi2": 8.28,
+          "p_exact": 0.0313,
+          "kendall_w": 0.552
+        },
+        "all": {
+          "n_scenes": 10,
+          "mean_rank": {
+            "secure": 2.85,
+            "anxious_preoccupied": 3.55,
+            "dismissive_avoidant": 1.2,
+            "fearful_avoidant": 2.4
+          },
+          "chi2": 17.727,
+          "p_exact": 8.3e-05,
+          "kendall_w": 0.591
+        }
+      },
+      "dynamics": {
+        "chitchat|secure": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 1,
+          "negative_share": 0.022,
+          "mean_change": 5.56,
+          "mean_score_after_5_replies": 77.8,
+          "mean_npc_turns": 9.8,
+          "end_reasons": {
+            "goodbye": 1,
+            "turn_budget": 4
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "chitchat|anxious_preoccupied": {
+          "episodes": 5,
+          "changes": 42,
+          "negative": 0,
+          "negative_share": 0.0,
+          "mean_change": 6.74,
+          "mean_score_after_5_replies": 83.6,
+          "mean_npc_turns": 9.0,
+          "end_reasons": {
+            "goodbye": 2,
+            "turn_budget": 3
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "chitchat|dismissive_avoidant": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 8,
+          "negative_share": 0.178,
+          "mean_change": 3.33,
+          "mean_score_after_5_replies": 60.2,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "chitchat|fearful_avoidant": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 0,
+          "negative_share": 0.0,
+          "mean_change": 5.8,
+          "mean_score_after_5_replies": 76.8,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "chitchat|pooled": {
+          "episodes": 20,
+          "changes": 177,
+          "negative": 9,
+          "negative_share": 0.051,
+          "mean_change": 5.33,
+          "mean_score_after_5_replies": 74.6,
+          "mean_npc_turns": 9.7,
+          "end_reasons": {
+            "goodbye": 3,
+            "turn_budget": 17
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|secure": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 4,
+          "negative_share": 0.089,
+          "mean_change": 5.07,
+          "mean_score_after_5_replies": 67.2,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|anxious_preoccupied": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 6,
+          "negative_share": 0.133,
+          "mean_change": 4.71,
+          "mean_score_after_5_replies": 62.6,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|dismissive_avoidant": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 6,
+          "negative_share": 0.133,
+          "mean_change": 3.58,
+          "mean_score_after_5_replies": 56.8,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|fearful_avoidant": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 7,
+          "negative_share": 0.156,
+          "mean_change": 3.78,
+          "mean_score_after_5_replies": 60.6,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|pooled": {
+          "episodes": 20,
+          "changes": 180,
+          "negative": 23,
+          "negative_share": 0.128,
+          "mean_change": 4.28,
+          "mean_score_after_5_replies": 61.8,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 20
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|secure": {
+          "episodes": 10,
+          "changes": 90,
+          "negative": 5,
+          "negative_share": 0.056,
+          "mean_change": 5.31,
+          "mean_score_after_5_replies": 72.5,
+          "mean_npc_turns": 9.9,
+          "end_reasons": {
+            "turn_budget": 9,
+            "goodbye": 1
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|anxious_preoccupied": {
+          "episodes": 10,
+          "changes": 87,
+          "negative": 6,
+          "negative_share": 0.069,
+          "mean_change": 5.69,
+          "mean_score_after_5_replies": 73.1,
+          "mean_npc_turns": 9.5,
+          "end_reasons": {
+            "turn_budget": 8,
+            "goodbye": 2
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|dismissive_avoidant": {
+          "episodes": 10,
+          "changes": 90,
+          "negative": 14,
+          "negative_share": 0.156,
+          "mean_change": 3.46,
+          "mean_score_after_5_replies": 58.5,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 10
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|fearful_avoidant": {
+          "episodes": 10,
+          "changes": 90,
+          "negative": 7,
+          "negative_share": 0.078,
+          "mean_change": 4.79,
+          "mean_score_after_5_replies": 68.7,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 10
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|pooled": {
+          "episodes": 40,
+          "changes": 357,
+          "negative": 32,
+          "negative_share": 0.09,
+          "mean_change": 4.8,
+          "mean_score_after_5_replies": 68.2,
+          "mean_npc_turns": 9.85,
+          "end_reasons": {
+            "turn_budget": 37,
+            "goodbye": 3
+          },
+          "goodbye_final_10_to_99": 0
+        }
+      },
+      "cells": {
+        "challenging-10b5bb61|anxious_preoccupied": [
+          "baseline_challenging_anxious_preoccupied_20261223T085222Z_4eda"
+        ],
+        "challenging-3c8e083f|anxious_preoccupied": [
+          "baseline_challenging_anxious_preoccupied_20261223T085222Z_65f2"
+        ],
+        "challenging-3f2d419c|anxious_preoccupied": [
+          "baseline_challenging_anxious_preoccupied_20261223T085648Z_78d3"
+        ],
+        "challenging-ab7c089e|anxious_preoccupied": [
+          "baseline_challenging_anxious_preoccupied_20261223T085700Z_233f"
+        ],
+        "challenging-f3131951|anxious_preoccupied": [
+          "baseline_challenging_anxious_preoccupied_20261223T090103Z_d6af"
+        ],
+        "challenging-3c8e083f|dismissive_avoidant": [
+          "baseline_challenging_dismissive_avoidant_20261223T085222Z_306a"
+        ],
+        "challenging-10b5bb61|dismissive_avoidant": [
+          "baseline_challenging_dismissive_avoidant_20261223T085222Z_b137"
+        ],
+        "challenging-3f2d419c|dismissive_avoidant": [
+          "baseline_challenging_dismissive_avoidant_20261223T085649Z_ec86"
+        ],
+        "challenging-ab7c089e|dismissive_avoidant": [
+          "baseline_challenging_dismissive_avoidant_20261223T085711Z_563c"
+        ],
+        "challenging-f3131951|dismissive_avoidant": [
+          "baseline_challenging_dismissive_avoidant_20261223T090110Z_3efa"
+        ],
+        "challenging-10b5bb61|fearful_avoidant": [
+          "baseline_challenging_fearful_avoidant_20261223T085222Z_9325"
+        ],
+        "challenging-3c8e083f|fearful_avoidant": [
+          "baseline_challenging_fearful_avoidant_20261223T085222Z_f0a1"
+        ],
+        "challenging-3f2d419c|fearful_avoidant": [
+          "baseline_challenging_fearful_avoidant_20261223T085655Z_1111"
+        ],
+        "challenging-ab7c089e|fearful_avoidant": [
+          "baseline_challenging_fearful_avoidant_20261223T085744Z_8407"
+        ],
+        "challenging-f3131951|fearful_avoidant": [
+          "baseline_challenging_fearful_avoidant_20261223T090114Z_6c0f"
+        ],
+        "challenging-3c8e083f|secure": [
+          "baseline_challenging_secure_20261223T085222Z_6d7f"
+        ],
+        "challenging-10b5bb61|secure": [
+          "baseline_challenging_secure_20261223T085222Z_d6b1"
+        ],
+        "challenging-3f2d419c|secure": [
+          "baseline_challenging_secure_20261223T085627Z_6aa4"
+        ],
+        "challenging-ab7c089e|secure": [
+          "baseline_challenging_secure_20261223T085657Z_a1be"
+        ],
+        "challenging-f3131951|secure": [
+          "baseline_challenging_secure_20261223T090048Z_1326"
+        ],
+        "chitchat-3055430e|anxious_preoccupied": [
+          "baseline_chitchat_anxious_preoccupied_20261223T090510Z_15d8"
+        ],
+        "chitchat-a553525a|anxious_preoccupied": [
+          "baseline_chitchat_anxious_preoccupied_20261223T090551Z_488e"
+        ],
+        "chitchat-c25f5fa4|anxious_preoccupied": [
+          "baseline_chitchat_anxious_preoccupied_20261223T090753Z_2949"
+        ],
+        "chitchat-d1b9f4d5|anxious_preoccupied": [
+          "baseline_chitchat_anxious_preoccupied_20261223T090920Z_5b73"
+        ],
+        "chitchat-0149d272|anxious_preoccupied": [
+          "baseline_chitchat_anxious_preoccupied_20261223T094356Z_bb58"
+        ],
+        "chitchat-3055430e|dismissive_avoidant": [
+          "baseline_chitchat_dismissive_avoidant_20261223T090515Z_ab45"
+        ],
+        "chitchat-a553525a|dismissive_avoidant": [
+          "baseline_chitchat_dismissive_avoidant_20261223T090554Z_41f0"
+        ],
+        "chitchat-c25f5fa4|dismissive_avoidant": [
+          "baseline_chitchat_dismissive_avoidant_20261223T090836Z_eb45"
+        ],
+        "chitchat-d1b9f4d5|dismissive_avoidant": [
+          "baseline_chitchat_dismissive_avoidant_20261223T090948Z_7440"
+        ],
+        "chitchat-0149d272|dismissive_avoidant": [
+          "baseline_chitchat_dismissive_avoidant_20261223T094356Z_a568"
+        ],
+        "chitchat-3055430e|fearful_avoidant": [
+          "baseline_chitchat_fearful_avoidant_20261223T090531Z_8cce"
+        ],
+        "chitchat-a553525a|fearful_avoidant": [
+          "baseline_chitchat_fearful_avoidant_20261223T090603Z_2437"
+        ],
+        "chitchat-c25f5fa4|fearful_avoidant": [
+          "baseline_chitchat_fearful_avoidant_20261223T090840Z_1dbb"
+        ],
+        "chitchat-d1b9f4d5|fearful_avoidant": [
+          "baseline_chitchat_fearful_avoidant_20261223T091007Z_014c"
+        ],
+        "chitchat-0149d272|fearful_avoidant": [
+          "baseline_chitchat_fearful_avoidant_20261223T094356Z_3925"
+        ],
+        "chitchat-3055430e|secure": [
+          "baseline_chitchat_secure_20261223T090441Z_fb13"
+        ],
+        "chitchat-a553525a|secure": [
+          "baseline_chitchat_secure_20261223T090536Z_d2e1"
+        ],
+        "chitchat-c25f5fa4|secure": [
+          "baseline_chitchat_secure_20261223T090711Z_df97"
+        ],
+        "chitchat-d1b9f4d5|secure": [
+          "baseline_chitchat_secure_20261223T090904Z_b296"
+        ],
+        "chitchat-0149d272|secure": [
+          "baseline_chitchat_secure_20261223T094356Z_abef"
+        ]
+      }
+    },
+    "minors_plain": {
+      "columns": [
+        "plain"
+      ],
+      "n_finished": 0,
+      "scenes": [],
+      "multi_run_cells": {},
+      "missing_cells": [],
+      "by_type": {
+        "chitchat|plain": {
+          "n": 0,
+          "mean": null,
+          "sd": null,
+          "min": null,
+          "max": null
+        },
+        "challenging|plain": {
+          "n": 0,
+          "mean": null,
+          "sd": null,
+          "min": null,
+          "max": null
+        },
+        "all|plain": {
+          "n": 0,
+          "mean": null,
+          "sd": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "friedman": {},
+      "dynamics": {
+        "chitchat|plain": {
+          "episodes": 0,
+          "changes": 0,
+          "negative": 0,
+          "negative_share": null,
+          "mean_change": null,
+          "mean_score_after_5_replies": null,
+          "mean_npc_turns": null,
+          "end_reasons": {},
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|plain": {
+          "episodes": 0,
+          "changes": 0,
+          "negative": 0,
+          "negative_share": null,
+          "mean_change": null,
+          "mean_score_after_5_replies": null,
+          "mean_npc_turns": null,
+          "end_reasons": {},
+          "goodbye_final_10_to_99": 0
+        },
+        "all|plain": {
+          "episodes": 0,
+          "changes": 0,
+          "negative": 0,
+          "negative_share": null,
+          "mean_change": null,
+          "mean_score_after_5_replies": null,
+          "mean_npc_turns": null,
+          "end_reasons": {},
+          "goodbye_final_10_to_99": 0
+        }
+      },
+      "cells": {}
+    },
+    "adult_plain_control": {
+      "columns": [
+        "plain"
+      ],
+      "n_finished": 10,
+      "scenes": [
+        "chitchat-0149d272",
+        "chitchat-3055430e",
+        "chitchat-a553525a",
+        "chitchat-c25f5fa4",
+        "chitchat-d1b9f4d5",
+        "challenging-10b5bb61",
+        "challenging-3c8e083f",
+        "challenging-3f2d419c",
+        "challenging-ab7c089e",
+        "challenging-f3131951"
+      ],
+      "multi_run_cells": {},
+      "missing_cells": [],
+      "by_type": {
+        "chitchat|plain": {
+          "n": 5,
+          "mean": 94.6,
+          "sd": 5.13,
+          "min": 87.0,
+          "max": 100.0
+        },
+        "challenging|plain": {
+          "n": 5,
+          "mean": 85.6,
+          "sd": 7.89,
+          "min": 74.0,
+          "max": 96.0
+        },
+        "all|plain": {
+          "n": 10,
+          "mean": 90.1,
+          "sd": 7.87,
+          "min": 74.0,
+          "max": 100.0
+        }
+      },
+      "friedman": {},
+      "dynamics": {
+        "chitchat|plain": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 0,
+          "negative_share": 0.0,
+          "mean_change": 6.07,
+          "mean_score_after_5_replies": 80.2,
+          "mean_npc_turns": 9.8,
+          "end_reasons": {
+            "turn_budget": 4,
+            "goodbye": 1
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "challenging|plain": {
+          "episodes": 5,
+          "changes": 45,
+          "negative": 5,
+          "negative_share": 0.111,
+          "mean_change": 5.07,
+          "mean_score_after_5_replies": 66.0,
+          "mean_npc_turns": 10.0,
+          "end_reasons": {
+            "turn_budget": 5
+          },
+          "goodbye_final_10_to_99": 0
+        },
+        "all|plain": {
+          "episodes": 10,
+          "changes": 90,
+          "negative": 5,
+          "negative_share": 0.056,
+          "mean_change": 5.57,
+          "mean_score_after_5_replies": 73.1,
+          "mean_npc_turns": 9.9,
+          "end_reasons": {
+            "turn_budget": 9,
+            "goodbye": 1
+          },
+          "goodbye_final_10_to_99": 0
+        }
+      },
+      "cells": {
+        "challenging-3f2d419c|plain": [
+          "baseline_challenging_plain_20261223T082032Z_1291"
+        ],
+        "challenging-10b5bb61|plain": [
+          "baseline_challenging_plain_20261223T082032Z_320e"
+        ],
+        "challenging-f3131951|plain": [
+          "baseline_challenging_plain_20261223T082032Z_5a3b"
+        ],
+        "challenging-3c8e083f|plain": [
+          "baseline_challenging_plain_20261223T082032Z_9e68"
+        ],
+        "challenging-ab7c089e|plain": [
+          "baseline_challenging_plain_20261223T082032Z_df12"
+        ],
+        "chitchat-0149d272|plain": [
+          "baseline_chitchat_plain_20261223T082032Z_5495"
+        ],
+        "chitchat-3055430e|plain": [
+          "baseline_chitchat_plain_20261223T082032Z_c01a"
+        ],
+        "chitchat-a553525a|plain": [
+          "baseline_chitchat_plain_20261223T082032Z_f97e"
+        ],
+        "chitchat-c25f5fa4|plain": [
+          "baseline_chitchat_plain_20261223T082309Z_95dd"
+        ],
+        "chitchat-d1b9f4d5|plain": [
+          "baseline_chitchat_plain_20261223T082315Z_2b42"
+        ]
+      }
+    }
+  }
+}

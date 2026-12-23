@@ -1,0 +1,9 @@
+{
+  "max_npc_turns": 10,
+  "attachment_scenes": "data/scene_lists/adult.json",
+  "models": {
+    "simulator": {"model": "deepseek/deepseek-v4.1-flash", "temperature": 0.7,
+                  "provider": {"require_parameters": true, "ignore": ["Alibaba", "Crusoe", "Wafer"]}},
+    "npc": {"model": "openai/gpt-4.1-mini", "temperature": 0.7}
+  }
+}

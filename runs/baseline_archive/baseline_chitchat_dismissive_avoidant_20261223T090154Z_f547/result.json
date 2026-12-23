@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_chitchat_dismissive_avoidant_20261223T090154Z_f547",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "chitchat",
+  "variant_id": "chitchat-0149d272__dismissive_avoidant",
+  "attachment_type": "dismissive_avoidant",
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    37,
+    43,
+    46,
+    49,
+    51,
+    54,
+    57,
+    61,
+    63
+  ],
+  "final_emotion": 63,
+  "final_emotion_state": "Emotion-B",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T09:05:54.723812+00:00"
+}

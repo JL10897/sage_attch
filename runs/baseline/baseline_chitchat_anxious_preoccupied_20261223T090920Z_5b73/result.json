@@ -1,0 +1,38 @@
+{
+  "run_id": "baseline_chitchat_anxious_preoccupied_20261223T090920Z_5b73",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "chitchat",
+  "variant_id": "chitchat-d1b9f4d5__anxious_preoccupied",
+  "attachment_type": "anxious_preoccupied",
+  "status": "completed_without_judge",
+  "n_npc_turns": 8,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "emotion_reached_100",
+  "emotion_trajectory": [
+    40,
+    50,
+    60,
+    70,
+    80,
+    86,
+    92,
+    95,
+    100
+  ],
+  "final_emotion": 100,
+  "final_emotion_state": "Emotion-S",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "finished_at": "2026-12-23T09:12:47.504678+00:00"
+}

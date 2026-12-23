@@ -1,0 +1,6 @@
+.env
+.references/
+__pycache__/
+*.pyc
+runs/dev/
+.DS_Store

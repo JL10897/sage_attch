@@ -1,0 +1,56 @@
+{
+  "run_id": "baseline_chitchat_dismissive_avoidant_20261223T090515Z_ab45",
+  "run_name": "baseline",
+  "started_at": "2026-12-23T09:05:15.047064+00:00",
+  "condition": "attachment",
+  "suite": "chitchat",
+  "base_id": "chitchat-3055430e",
+  "variant_id": "chitchat-3055430e__dismissive_avoidant",
+  "attachment_type": "dismissive_avoidant",
+  "scene_file": "data/scenes/chitchat_3055430e.json",
+  "scene_sha256": "c8c8d87adec9dad47195cb7d02928b3d654d50b8e1d2020f6878782023232631",
+  "scene_source": {
+    "repo": "https://github.com/Tencent/digitalhuman",
+    "commit": "989eb4c9d787f411abc0bbb68533f4f4a55f3f12",
+    "file": "SAGE/chitchat/profile/simulator_profile_withfirsttalk.jsonl",
+    "id": "3055430e-7fc3-4cfc-b63c-5cf3bbec70f9"
+  },
+  "cards_file": "data/cards/attachment_cards_v0_2.json",
+  "cards_sha256": "f96c3713b4e171cfbe57b10922fefa80076b806d9e9e4bf794b7ebbbccd76adb",
+  "cards_schema_version": "0.2.0",
+  "prompt_sha256": {
+    "sage_attach/sage_prompts.py": "b632e080d2b692ece2eee0fa7732c81056fd83fba5c1237379b2d33dd278c920",
+    "sage_attach/simulator.py": "4b28226ae3c571f20a8b94af42e3a1bb64c265a42db6942dbe1715981837c9fc",
+    "sage_attach/evaluator.py": "3e985aebdd231bfa5423adadeadc8c0e135859cb3dc8973d8dfb7992c4ea574c",
+    "sage_attach/judge_prompt_v1.md": "39380444850fb4d9f68be312cecb915fae9ecd6528828023a55670c2d2d1cf6f"
+  },
+  "config_file": "config/models_baseline.json",
+  "attachment_scenes": "data/scene_lists/baseline.json",
+  "include_minors": false,
+  "include_minors_source": "config",
+  "adult_plain_control": true,
+  "models": {
+    "simulator": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "temperature": 0.7,
+      "provider": {
+        "require_parameters": true,
+        "ignore": [
+          "Alibaba",
+          "Crusoe",
+          "Wafer"
+        ]
+      }
+    },
+    "npc": {
+      "model": "openai/gpt-4.1-mini",
+      "temperature": 0.7
+    }
+  },
+  "max_npc_turns": 10,
+  "npc_system_prompt": "你是一个智能聊天伙伴，你擅长高情商地和用户聊天，让用户感到舒适、愉快或得到需要的帮助。",
+  "code": {
+    "commit": "92902e140489b3e7ce9ac9399bfe4b130f97ffde",
+    "dirty_files": []
+  }
+}

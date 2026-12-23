@@ -1,0 +1,50 @@
+{
+  "run_id": "baseline_chitchat_plain_20261223T082032Z_c01a",
+  "run_name": "baseline",
+  "started_at": "2026-12-23T08:20:32.429850+00:00",
+  "condition": "plain",
+  "suite": "chitchat",
+  "base_id": "chitchat-3055430e",
+  "variant_id": "chitchat-3055430e__plain",
+  "attachment_type": null,
+  "scene_list_file": "data/scene_lists/baseline.json",
+  "scene_list_sha256": "1a114703b25c996513d595e2974b8130473a5967d5957c9f36d2507ecf264465",
+  "sage_file": "data/sage/chitchat/simulator_profile_withfirsttalk.jsonl",
+  "sage_sha256": "1d63d99e684933707414d679b1663373ae5cb5b106b23d583cc2a5480cba7e6c",
+  "sage_id": "3055430e-7fc3-4cfc-b63c-5cf3bbec70f9",
+  "prompt_sha256": {
+    "sage_attach/sage_prompts.py": "b632e080d2b692ece2eee0fa7732c81056fd83fba5c1237379b2d33dd278c920",
+    "sage_attach/simulator.py": "4b28226ae3c571f20a8b94af42e3a1bb64c265a42db6942dbe1715981837c9fc",
+    "sage_attach/evaluator.py": "3e985aebdd231bfa5423adadeadc8c0e135859cb3dc8973d8dfb7992c4ea574c",
+    "sage_attach/judge_prompt_v1.md": "39380444850fb4d9f68be312cecb915fae9ecd6528828023a55670c2d2d1cf6f"
+  },
+  "config_file": "config/models_baseline.json",
+  "attachment_scenes": "data/scene_lists/baseline.json",
+  "include_minors": false,
+  "include_minors_source": "config",
+  "adult_plain_control": true,
+  "models": {
+    "simulator": {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "temperature": 0.7,
+      "provider": {
+        "require_parameters": true,
+        "ignore": [
+          "Alibaba",
+          "Crusoe",
+          "Wafer"
+        ]
+      }
+    },
+    "npc": {
+      "model": "openai/gpt-4.1-mini",
+      "temperature": 0.7
+    }
+  },
+  "max_npc_turns": 10,
+  "npc_system_prompt": "你是一个智能聊天伙伴，你擅长高情商地和用户聊天，让用户感到舒适、愉快或得到需要的帮助。",
+  "code": {
+    "commit": "2f5654b010bf8372e159aaa48b05f58df87bd71d",
+    "dirty_files": []
+  }
+}

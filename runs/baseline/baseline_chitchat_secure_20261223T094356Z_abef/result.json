@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_chitchat_secure_20261223T094356Z_abef",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "chitchat",
+  "variant_id": "chitchat-0149d272__secure",
+  "attachment_type": "secure",
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    48,
+    56,
+    60,
+    66,
+    69,
+    73,
+    76,
+    78,
+    80
+  ],
+  "final_emotion": 80,
+  "final_emotion_state": "Emotion-A",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T09:48:36.092855+00:00"
+}

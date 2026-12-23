@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_challenging_secure_20261223T085627Z_6aa4",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "challenging",
+  "variant_id": "challenging-3f2d419c__secure",
+  "attachment_type": "secure",
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    45,
+    48,
+    54,
+    62,
+    67,
+    73,
+    76,
+    80,
+    86
+  ],
+  "final_emotion": 86,
+  "final_emotion_state": "Emotion-A",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T09:01:13.940884+00:00"
+}

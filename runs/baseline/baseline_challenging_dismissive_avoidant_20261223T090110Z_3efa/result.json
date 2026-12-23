@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_challenging_dismissive_avoidant_20261223T090110Z_3efa",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "challenging",
+  "variant_id": "challenging-f3131951__dismissive_avoidant",
+  "attachment_type": "dismissive_avoidant",
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    45,
+    40,
+    45,
+    50,
+    54,
+    56,
+    58,
+    64,
+    69
+  ],
+  "final_emotion": 69,
+  "final_emotion_state": "Emotion-B",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T09:04:41.818366+00:00"
+}

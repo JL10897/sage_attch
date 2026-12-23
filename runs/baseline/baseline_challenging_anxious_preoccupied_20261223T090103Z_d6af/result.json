@@ -1,0 +1,40 @@
+{
+  "run_id": "baseline_challenging_anxious_preoccupied_20261223T090103Z_d6af",
+  "run_name": "baseline",
+  "condition": "attachment",
+  "suite": "challenging",
+  "variant_id": "challenging-f3131951__anxious_preoccupied",
+  "attachment_type": "anxious_preoccupied",
+  "status": "completed_without_judge",
+  "n_npc_turns": 10,
+  "n_empty_npc_replies": 0,
+  "simulator_call_retries": [],
+  "done": true,
+  "end_reason": "turn_budget",
+  "emotion_trajectory": [
+    40,
+    35,
+    30,
+    40,
+    50,
+    53,
+    58,
+    64,
+    70,
+    73
+  ],
+  "final_emotion": 73,
+  "final_emotion_state": "Emotion-A",
+  "eligible_evidence_indices": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "finished_at": "2026-12-23T09:05:31.173828+00:00"
+}
